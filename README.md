@@ -40,3 +40,13 @@ Questa sezione è stata creata lavorando
 
 su un branch separato chiamato nuova-pagina.
 
+\## Obiettivo del progetto
+
+
+
+Questo repository serve per imparare
+
+a utilizzare Git e GitHub attraverso
+
+esercizi pratici.
+
