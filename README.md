@@ -32,3 +32,11 @@ Questo è il mio primo progetto gestito con Git.
 
 \- Risoluzione dei conflitti
 
+\## Nuova pagina
+
+
+
+Questa sezione è stata creata lavorando
+
+su un branch separato chiamato nuova-pagina.
+
