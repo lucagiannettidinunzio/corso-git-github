@@ -1,7 +1,34 @@
 # corso-git-github
+
 Il mio primo progetto per imparare Git e GitHub
+
 ## Il mio primo progetto Git
 
 Sto imparando a utilizzare Git e GitHub.
 
 Questa è la mia prima modifica!
+
+\# Corso Git e GitHub
+
+
+
+Questo è il mio primo progetto gestito con Git.
+
+
+
+\## Cosa sto imparando
+
+
+
+\- Clone
+
+\- Commit
+
+\- Branch
+
+\- Merge
+
+\- Pull Request
+
+\- Risoluzione dei conflitti
+
