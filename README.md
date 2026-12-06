@@ -40,12 +40,15 @@ Questa sezione è stata creata lavorando
 
 su un branch separato chiamato nuova-pagina.
 
-\## Messaggio del progetto
-
-
-
+## Messaggio del progetto
 
 Benvenuto nel progetto!
+
 Ciao, questo è il mio progetto!
 
+## Obiettivo del progetto
+
+Questo repository serve per imparare
+a utilizzare Git e GitHub attraverso
+esercizi pratici.
 
